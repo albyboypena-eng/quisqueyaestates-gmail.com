@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Quisqueya Estates — Property Management, Done Simply</title>
+<link rel="icon" href="/logo.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body class="landing">
+
+<nav class="landing-nav">
+  <div class="landing-nav-inner">
+    <span class="landing-nav-brand"><img src="/logo.svg" alt="Quisqueya Estates" class="brand-mark"> Quisqueya Estates</span>
+    <div class="landing-nav-links">
+      <a href="#services">Services</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#calculator">Earnings</a>
+      <a href="#properties">Properties</a>
+      <a href="#contact" class="btn small">Get in Touch</a>
+    </div>
+  </div>
+</nav>
+
+<header class="landing-hero">
+  <div class="landing-hero-inner">
+    <img src="/logo.svg" alt="Quisqueya Estates" class="brand-mark">
+    <h1>Quisqueya Estates</h1>
+    <p class="landing-tagline">Full-service property management for vacation rentals in the Dominican Republic</p>
+    <a href="#contact" class="btn">Get a Free Property Review</a>
+    <div class="landing-trustbar">
+      <span>Transparent statements</span>
+      <span>Real-time owner portal</span>
+      <span>Fast guest communication</span>
+    </div>
+  </div>
+</header>
+
+<main class="landing-main">
+  <section id="services" class="landing-features">
+    <h2>What we handle for you</h2>
+    <div class="landing-grid">
+      <div class="landing-card">
+        <h3>Guest communication</h3>
+        <p>Every guest question, from check-in details to local recommendations, gets a fast, professional reply.</p>
+      </div>
+      <div class="landing-card">
+        <h3>Booking &amp; calendar management</h3>
+        <p>Every reservation is tracked in one place, so your property is never double-booked or left unmanaged.</p>
+      </div>
+      <div class="landing-card">
+        <h3>Cleaning &amp; turnovers</h3>
+        <p>The moment a guest checks out, a cleaning task is scheduled automatically — nothing falls through the cracks.</p>
+      </div>
+      <div class="landing-card">
+        <h3>Transparent financial reporting</h3>
+        <p>Income, expenses, our management fee, and your payout — all visible any time, not just once a month.</p>
+      </div>
+      <div class="landing-card">
+        <h3>Real-time owner portal</h3>
+        <p>Log in any time to see exactly how your property is performing, with no waiting on an email or a call.</p>
+      </div>
+      <div class="landing-card">
+        <h3>AI-assisted guest support</h3>
+        <p>Faster response times powered by AI-drafted replies, reviewed by a real person before anything is sent.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how-it-works" class="landing-process">
+    <h2>How it works</h2>
+    <div class="landing-steps">
+      <div class="landing-step">
+        <span class="landing-step-num">01</span>
+        <div>
+          <h3>We review your property</h3>
+          <p>We look at location, amenities, and realistic earning potential before anything else.</p>
+        </div>
+      </div>
+      <div class="landing-step">
+        <span class="landing-step-num">02</span>
+        <div>
+          <h3>We set up management</h3>
+          <p>Pricing, management fee, and how you'll get paid — agreed up front, no surprises.</p>
+        </div>
+      </div>
+      <div class="landing-step">
+        <span class="landing-step-num">03</span>
+        <div>
+          <h3>We run the day-to-day</h3>
+          <p>Guest messages, bookings, and cleaning turnovers are handled for you from day one.</p>
+        </div>
+      </div>
+      <div class="landing-step">
+        <span class="landing-step-num">04</span>
+        <div>
+          <h3>You watch it work</h3>
+          <p>Your owner portal shows income, expenses, and payouts — updated in real time, always available.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="calculator" class="landing-calculator">
+    <h2>See what your property could earn</h2>
+    <p>A rough monthly estimate — adjust the numbers to match your property.</p>
+    <div class="calc-box">
+      <div class="calc-inputs">
+        <label for="c-rate">Nightly Rate ($)</label>
+        <input id="c-rate" type="number" min="0" value="150">
+        <label for="c-occupancy">Occupancy (%)</label>
+        <input id="c-occupancy" type="number" min="0" max="100" value="65">
+        <label for="c-fee">Management Fee (%)</label>
+        <input id="c-fee" type="number" min="0" max="100" value="20">
+      </div>
+      <div class="calc-results">
+        <div class="calc-result-row">
+          <span>Estimated gross income</span>
+          <strong id="c-gross">$0</strong>
+        </div>
+        <div class="calc-result-row">
+          <span>Management fee</span>
+          <strong id="c-fee-amount" class="amount-expense">$0</strong>
+        </div>
+        <div class="calc-result-row calc-net">
+          <span>Your estimated net payout</span>
+          <strong id="c-net" class="amount-income">$0</strong>
+        </div>
+      </div>
+    </div>
+    <p class="calc-disclaimer">* Illustrative only. Actual results vary by location, season, and property type.</p>
+  </section>
+
+  <section id="properties" class="landing-portfolio">
+    <h2>Properties we manage</h2>
+    <div id="portfolio-grid" class="landing-grid">
+      <p class="hint">Loading…</p>
+    </div>
+  </section>
+
+  <section id="contact" class="landing-contact">
+    <h2>Tell us about your property</h2>
+    <p>We'll follow up within a day to talk through management, pricing, and how much your property could be earning.</p>
+
+    <div class="contact-tiles">
+      <a class="contact-tile" href="https://wa.me/14073007167" target="_blank" rel="noopener">
+        <strong>WhatsApp</strong>
+        <span>+1 (407) 300-7167</span>
+      </a>
+      <a class="contact-tile" href="tel:+14073007167">
+        <strong>Phone</strong>
+        <span>+1 (407) 300-7167</span>
+      </a>
+    </div>
+
+    <form id="lead-form" class="landing-form">
+      <label for="l-name">Your Name</label>
+      <input id="l-name" required>
+      <label for="l-email">Email</label>
+      <input id="l-email" type="email" required>
+      <label for="l-phone">Phone</label>
+      <input id="l-phone">
+      <label for="l-property-name">Property Name / Location</label>
+      <input id="l-property-name">
+      <label for="l-property-address">Address</label>
+      <input id="l-property-address">
+      <label for="l-bedrooms">Bedrooms</label>
+      <input id="l-bedrooms" type="number" min="0">
+      <label for="l-notes">Anything else we should know?</label>
+      <textarea id="l-notes" rows="3"></textarea>
+      <button type="submit" class="btn full">Request a Callback</button>
+      <p id="lead-status" class="lead-status"></p>
+    </form>
+  </section>
+</main>
+
+<section class="landing-lifestyle">
+  <p class="landing-lifestyle-caption">This is what rental life in the Dominican Republic looks like.</p>
+</section>
+
+<footer class="landing-footer">
+  <p>Quisqueya Estates · Punta Cana · Cabarete · Santo Domingo</p>
+</footer>
+
+<script>
+document.getElementById('lead-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const status = document.getElementById('lead-status');
+  status.textContent = 'Sending…';
+  try {
+    const res = await fetch('/api/leads/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        name: document.getElementById('l-name').value,
+        email: document.getElementById('l-email').value,
+        phone: document.getElementById('l-phone').value,
+        propertyName: document.getElementById('l-property-name').value,
+        propertyAddress: document.getElementById('l-property-address').value,
+        bedrooms: document.getElementById('l-bedrooms').value,
+        notes: document.getElementById('l-notes').value,
+      }),
+    });
+    if (!res.ok) throw new Error('Something went wrong. Please try again.');
+    document.getElementById('lead-form').reset();
+    status.textContent = "Thanks! We'll be in touch within a day.";
+  } catch (err) {
+    status.textContent = err.message;
+  }
+});
+
+function calcMoney(n) {
+  return '$' + Math.round(n).toLocaleString('en-US');
+}
+function runCalculator() {
+  const rate = parseFloat(document.getElementById('c-rate').value) || 0;
+  const occupancy = parseFloat(document.getElementById('c-occupancy').value) || 0;
+  const fee = parseFloat(document.getElementById('c-fee').value) || 0;
+  const nightsPerMonth = 30 * (occupancy / 100);
+  const gross = rate * nightsPerMonth;
+  const feeAmount = gross * (fee / 100);
+  const net = gross - feeAmount;
+  document.getElementById('c-gross').textContent = calcMoney(gross);
+  document.getElementById('c-fee-amount').textContent = calcMoney(feeAmount);
+  document.getElementById('c-net').textContent = calcMoney(net);
+}
+['c-rate', 'c-occupancy', 'c-fee'].forEach((id) =>
+  document.getElementById(id).addEventListener('input', runCalculator)
+);
+runCalculator();
+
+const PROPERTY_PHOTOS = {
+  'Villa Punta Cana': 'https://images.unsplash.com/photo-1692736933760-8a8a9b8c1b6f?q=80&w=900&auto=format&fit=crop',
+  'Casa Cabarete': 'https://images.unsplash.com/photo-1647967076321-d52600f1f956?q=80&w=900&auto=format&fit=crop',
+  'Apartamento Piantini': 'https://images.unsplash.com/photo-1612149328830-ea5088d7dae2?q=80&w=900&auto=format&fit=crop',
+};
+const FALLBACK_PHOTO = 'https://images.unsplash.com/photo-1602608099803-96718a589bb3?q=80&w=900&auto=format&fit=crop';
+
+fetch('/api/properties/showcase')
+  .then((r) => r.json())
+  .then((properties) => {
+    const grid = document.getElementById('portfolio-grid');
+    if (!properties.length) {
+      grid.innerHTML = '<p class="hint">Properties coming soon.</p>';
+      return;
+    }
+    grid.innerHTML = properties
+      .map(
+        (p) => `
+      <div class="property-card">
+        <div class="property-card-photo" style="background-image:url('${PROPERTY_PHOTOS[p.name] || FALLBACK_PHOTO}')"></div>
+        <div class="property-card-body">
+          <h3>${p.name}</h3>
+          <p>${p.address || ''}</p>
+          <p>${p.bedrooms ?? '—'} bed · ${p.bathrooms ?? '—'} bath</p>
+          <p>${p.notes || ''}</p>
+        </div>
+      </div>`
+      )
+      .join('');
+  })
+  .catch(() => {
+    document.getElementById('portfolio-grid').innerHTML = '<p class="hint">Properties coming soon.</p>';
+  });
+</script>
+</body>
+</html>

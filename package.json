@@ -1,0 +1,12 @@
+{
+  "name": "dr-property-manager",
+  "version": "1.0.0",
+  "description": "Quisqueya Estates property management app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

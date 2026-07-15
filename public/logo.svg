@@ -1,0 +1,24 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="qe-sunset" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b4f47"/>
+      <stop offset="48%" stop-color="#c98f3f"/>
+      <stop offset="100%" stop-color="#d9622f"/>
+    </linearGradient>
+    <radialGradient id="qe-sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff3d6"/>
+      <stop offset="100%" stop-color="#f7ce78"/>
+    </radialGradient>
+  </defs>
+  <circle cx="50" cy="50" r="49" fill="url(#qe-sunset)" stroke="#f5ead6" stroke-width="2"/>
+  <circle cx="50" cy="41" r="15" fill="url(#qe-sun)"/>
+  <path d="M1 66 C 20 58, 35 58, 50 63 C 65 68, 80 68, 99 60 L 99 99 L 1 99 Z" fill="#0e6b60" opacity="0.8"/>
+  <path d="M50 84 C 47 66, 46 50, 52 32" stroke="#20160f" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <g fill="#20160f">
+    <path d="M52 32 C 38 24, 23 25, 13 36 C 26 33, 40 34, 52 39 Z"/>
+    <path d="M52 32 C 43 19, 30 11, 16 12 C 28 18, 39 26, 52 37 Z"/>
+    <path d="M52 32 C 52 17, 47 5, 37 -2 C 45 8, 50 20, 52 35 Z"/>
+    <path d="M52 32 C 61 19, 74 11, 88 12 C 76 18, 65 26, 52 37 Z"/>
+    <path d="M52 32 C 66 24, 81 25, 91 36 C 78 33, 64 34, 52 39 Z"/>
+  </g>
+</svg>

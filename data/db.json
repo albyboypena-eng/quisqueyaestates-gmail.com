@@ -1,0 +1,341 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "albyboypena11",
+      "password": "scrypt:aeec4286c5e7e9fe747deacefe3c2cd8:3801ca42303eac3c1a82074f561672d4bd1db25ab11baec2680f44f2a9297f8a8adb70a86f509797112f5a38abea1a62d4bd598fdc618863b7352955585b8f25",
+      "role": "admin",
+      "name": "Alby Peña"
+    },
+    {
+      "id": 2,
+      "username": "manager",
+      "password": "scrypt:130b697969b6f5a4bd6f77982cb765e4:d7cc1e36057b6817f20c95c2bc60fdb28257da424fcdd22dcb7575fd42989606ecc19feb2f1bb21bbe1cbb5391c748a1989b4dd3d217a575c06d3edd7b8d5d22",
+      "role": "manager",
+      "name": "Carla Nuñez"
+    },
+    {
+      "id": 3,
+      "username": "cleaner",
+      "password": "scrypt:2f3c11b8ef6207c1798f13478c7cb6bf:a16e6670b779fcd77e53c9c10002c21ed0d7af494089b1829ad5bf2202fd55819a65fcbf820039dfedb417592ed90f3a5bf7cd99f1b2e2b855c517b4841dd36a",
+      "role": "cleaner",
+      "name": "Luis Ramirez"
+    },
+    {
+      "id": 4,
+      "username": "owner_villa",
+      "password": "scrypt:0d86a3ec035eab0812da53a6990a2b4b:23c46c9aa6e2472849a02c1e97c447d7b22ace6b28a0c414719d6a49b9d24a4db0f55dd65a00d41b1f77533638494c6d8fafd21d61dad4c27df618ab4dcd8bb1",
+      "role": "owner",
+      "name": "Robert Chen"
+    },
+    {
+      "id": 5,
+      "username": "owner_casa",
+      "password": "scrypt:ea1e8205250fe2d1f1efc79918c35047:5614893d70c050eb762ef8eec22e54d124d2fdc61f354087edf78a9c388d5b242cd97500cba24e7c1b66160d656296788e5cfe2509c90e329137bdfc0702e631",
+      "role": "owner",
+      "name": "Elena Vasquez"
+    },
+    {
+      "id": 6,
+      "username": "owner_apto",
+      "password": "scrypt:ccf06db9e5c4ea69961d17564e8dd727:5f42a3fca37b7194c0253fe6605704f95a75685132c6e6ec019196c115bef96826233b125ba48d44f78e21bfe16843c5c0b8ecc33381504c7f12a55ebe6590fa",
+      "role": "owner",
+      "name": "Michael Torres"
+    }
+  ],
+  "properties": [
+    {
+      "id": 1,
+      "name": "Villa Punta Cana",
+      "address": "Cabeza de Toro, Punta Cana",
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "notes": "Beachfront villa with private pool",
+      "ownerId": 4,
+      "commissionPercent": 20
+    },
+    {
+      "id": 2,
+      "name": "Casa Cabarete",
+      "address": "Calle Principal, Cabarete",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "notes": "Steps from the kite beach",
+      "ownerId": 5,
+      "commissionPercent": 20
+    },
+    {
+      "id": 3,
+      "name": "Apartamento Piantini",
+      "address": "Av. Winston Churchill, Santo Domingo",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "notes": "City apartment near business district",
+      "ownerId": 6,
+      "commissionPercent": 15
+    }
+  ],
+  "guests": [
+    {
+      "id": 1,
+      "name": "John Miller",
+      "email": "john.miller@example.com",
+      "phone": "+1-305-555-0142",
+      "notes": "Repeat guest, prefers ground floor"
+    },
+    {
+      "id": 2,
+      "name": "Sophie Dubois",
+      "email": "sophie.dubois@example.com",
+      "phone": "+33-6-55-01-88-20",
+      "notes": ""
+    },
+    {
+      "id": 3,
+      "name": "Marco Rossi",
+      "email": "marco.rossi@example.com",
+      "phone": "+39-347-555-0199",
+      "notes": "Traveling with family, needs crib"
+    },
+    {
+      "id": 4,
+      "name": "Ana Gomez",
+      "email": "ana.gomez@example.com",
+      "phone": "+1-829-555-0173",
+      "notes": "Local, weekend booking"
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1,
+      "propertyId": 1,
+      "guestId": 1,
+      "checkIn": "2026-07-18",
+      "checkOut": "2026-07-25",
+      "guests": 4,
+      "status": "confirmed",
+      "totalAmount": 2450
+    },
+    {
+      "id": 2,
+      "propertyId": 2,
+      "guestId": 2,
+      "checkIn": "2026-07-20",
+      "checkOut": "2026-07-27",
+      "guests": 2,
+      "status": "confirmed",
+      "totalAmount": 980
+    },
+    {
+      "id": 3,
+      "propertyId": 1,
+      "guestId": 3,
+      "checkIn": "2026-08-01",
+      "checkOut": "2026-08-10",
+      "guests": 5,
+      "status": "pending",
+      "totalAmount": 3150
+    },
+    {
+      "id": 4,
+      "propertyId": 3,
+      "guestId": 4,
+      "checkIn": "2026-07-15",
+      "checkOut": "2026-07-17",
+      "guests": 1,
+      "status": "confirmed",
+      "totalAmount": 220
+    },
+    {
+      "id": 5,
+      "propertyId": 2,
+      "guestId": 4,
+      "checkIn": "2026-06-10",
+      "checkOut": "2026-06-14",
+      "guests": 2,
+      "status": "cancelled",
+      "totalAmount": 560
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "propertyId": 1,
+      "date": "2026-07-01",
+      "type": "income",
+      "category": "Booking",
+      "amount": 2450,
+      "currency": "USD",
+      "description": "Payment for John Miller booking"
+    },
+    {
+      "id": 2,
+      "propertyId": 1,
+      "date": "2026-07-03",
+      "type": "expense",
+      "category": "Maintenance",
+      "amount": 180,
+      "currency": "USD",
+      "description": "Pool pump repair"
+    },
+    {
+      "id": 3,
+      "propertyId": 2,
+      "date": "2026-07-05",
+      "type": "income",
+      "category": "Booking",
+      "amount": 980,
+      "currency": "USD",
+      "description": "Payment for Sophie Dubois booking"
+    },
+    {
+      "id": 4,
+      "propertyId": 2,
+      "date": "2026-07-06",
+      "type": "expense",
+      "category": "Cleaning",
+      "amount": 60,
+      "currency": "USD",
+      "description": "Post-checkout cleaning"
+    },
+    {
+      "id": 5,
+      "propertyId": 3,
+      "date": "2026-07-10",
+      "type": "income",
+      "category": "Booking",
+      "amount": 220,
+      "currency": "USD",
+      "description": "Payment for Ana Gomez booking"
+    },
+    {
+      "id": 6,
+      "propertyId": 1,
+      "date": "2026-07-12",
+      "type": "expense",
+      "category": "Utilities",
+      "amount": 145,
+      "currency": "USD",
+      "description": "Electricity bill"
+    }
+  ],
+  "cleaningTasks": [
+    {
+      "id": 1,
+      "propertyId": 1,
+      "bookingId": 1,
+      "date": "2026-07-25",
+      "assignedTo": "Luis Ramirez",
+      "status": "pending",
+      "notes": "Checkout clean, restock towels"
+    },
+    {
+      "id": 2,
+      "propertyId": 2,
+      "bookingId": 2,
+      "date": "2026-07-27",
+      "assignedTo": "Luis Ramirez",
+      "status": "pending",
+      "notes": "Deep clean kitchen"
+    },
+    {
+      "id": 3,
+      "propertyId": 3,
+      "bookingId": 4,
+      "date": "2026-07-17",
+      "assignedTo": "Luis Ramirez",
+      "status": "done",
+      "notes": "Standard turnover"
+    },
+    {
+      "id": 4,
+      "propertyId": 1,
+      "bookingId": null,
+      "date": "2026-07-16",
+      "assignedTo": "Luis Ramirez",
+      "status": "in-progress",
+      "notes": "Pre-arrival prep for John Miller"
+    }
+  ],
+  "payouts": [
+    {
+      "id": 1,
+      "propertyId": 1,
+      "date": "2026-07-05",
+      "amount": 1500,
+      "status": "paid",
+      "notes": "July partial payout"
+    },
+    {
+      "id": 2,
+      "propertyId": 2,
+      "date": "2026-07-10",
+      "amount": 700,
+      "status": "paid",
+      "notes": "July payout"
+    },
+    {
+      "id": 3,
+      "propertyId": 1,
+      "date": "2026-07-13",
+      "amount": 135,
+      "status": "paid",
+      "notes": "Remaining July balance"
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "propertyId": 1,
+      "guestId": 1,
+      "channel": "Airbnb",
+      "guestMessage": "Hi! What time is check-in and is there parking available at the villa?",
+      "draftReply": "",
+      "status": "draft"
+    }
+  ],
+  "leads": [
+    {
+      "id": 1,
+      "name": "Marisol Fernandez",
+      "email": "marisol.f@example.com",
+      "phone": "+1-809-555-0110",
+      "propertyName": "Beachfront condo, Bavaro",
+      "propertyAddress": "Bavaro, Punta Cana",
+      "bedrooms": 2,
+      "notes": "Currently self-managing, tired of handling guest messages herself",
+      "status": "contacted",
+      "source": "manual",
+      "outreachDraft": "",
+      "createdAt": "2026-07-08T14:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Diego Reyes",
+      "email": "diego.reyes@example.com",
+      "phone": "",
+      "propertyName": "Ocean View Loft",
+      "propertyAddress": "Las Terrenas",
+      "bedrooms": "",
+      "notes": "",
+      "status": "new",
+      "source": "landing_page",
+      "outreachDraft": "",
+      "createdAt": "2026-07-14T02:12:13.115Z"
+    },
+    {
+      "id": 3,
+      "status": "new",
+      "source": "manual",
+      "outreachDraft": "",
+      "createdAt": "2026-07-14T02:18:17.802Z",
+      "name": "melissa guerrero",
+      "email": "mel.glamour@icloud.com",
+      "phone": "2018815510",
+      "propertyName": "bell st ",
+      "propertyAddress": "190 bell st belleville nj",
+      "bedrooms": 3,
+      "notes": ""
+    }
+  ]
+}
