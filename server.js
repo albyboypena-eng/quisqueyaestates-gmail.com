@@ -21,9 +21,21 @@ const url = require('url');
   }
 })();
 
-const DATA_FILE = path.join(__dirname, 'data', 'db.json');
+// DATA_DIR can point at a mounted persistent disk (e.g. on Render) so data
+// survives redeploys instead of resetting to whatever's checked into git.
+const SEED_FILE = path.join(__dirname, 'data', 'db.json');
+const DATA_DIR = process.env.DATA_DIR || path.join(__dirname, 'data');
+const DATA_FILE = path.join(DATA_DIR, 'db.json');
 const PUBLIC_DIR = path.join(__dirname, 'public');
 const PORT = process.env.PORT || 3000;
+
+// first boot on a fresh disk: seed it from the data committed to the repo
+if (!fs.existsSync(DATA_FILE)) {
+  fs.mkdirSync(DATA_DIR, { recursive: true });
+  if (fs.existsSync(SEED_FILE) && path.resolve(SEED_FILE) !== path.resolve(DATA_FILE)) {
+    fs.copyFileSync(SEED_FILE, DATA_FILE);
+  }
+}
 
 // ---------- AI helper (Claude API, no SDK required) ----------
 function callClaude(systemPrompt, userPrompt) {

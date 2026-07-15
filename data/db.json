@@ -290,7 +290,7 @@
       "guestId": 1,
       "channel": "Airbnb",
       "guestMessage": "Hi! What time is check-in and is there parking available at the villa?",
-      "draftReply": "",
+      "draftReply": "# Reply to John Miller\n\nHi John! \n\nThanks so much for booking Villa Punta Cana – we're excited to have you! I'd be happy to help with those details about check-in time and parking. Could you give me just a moment to pull up the specific information for your July 18th arrival? I'll get back to you shortly with all the details you need.\n\nLooking forward to hosting you!\n\nBest regards,\nQuisqueya Estates Team",
       "status": "draft"
     }
   ],
